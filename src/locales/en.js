@@ -5,10 +5,10 @@ const en = {
       success: "Success",
       errors: {
         connection: "Connection Error",
-        invalid_data: "Invalid data"
-      }
-    }
-  }
+        invalid_data: "Invalid data",
+      },
+    },
+  },
 };
 
 export default en;

@@ -1,5 +1,5 @@
-import Deps from "deps.js";
-import { connect } from "index";
+import Deps from "../src/deps";
+import { connect } from "../src/index";
 
 const connectorThatOverwrites = {
   loco: { getWire: () => {} },
@@ -7,11 +7,11 @@ const connectorThatOverwrites = {
     en: {
       ui: {
         form: {
-          sending: "requesting"
-        }
-      }
-    }
-  }
+          sending: "requesting",
+        },
+      },
+    },
+  },
 };
 
 const connectorThatAdds = {
@@ -20,11 +20,11 @@ const connectorThatAdds = {
     pl: {
       ui: {
         form: {
-          sending: "wysyłam..."
-        }
-      }
-    }
-  }
+          sending: "wysyłam...",
+        },
+      },
+    },
+  },
 };
 
 describe("I18n", () => {

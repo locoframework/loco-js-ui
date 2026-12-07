@@ -207,16 +207,26 @@ connect(connector);
 🎊 Loco-JS-UI has no dependencies. 🎉
 
 
-# 👩🏽‍🔬 Tests
+# 👩🏽‍🔬 Development
 
 ```bash
-npm run test
+npm test          # run tests
+npm run lint      # ESLint + Prettier
+npm run build     # build dist/loco-ui.js
+npm start         # rebuild on change
 ```
 
 
 # 📈 Changelog
 
 ## Major releases 🎙
+
+### 7.0  _(unreleased)_
+
+* the server response key `success` has been renamed to `ok`
+* the source has been rewritten from CoffeeScript to JavaScript
+* `Element.classList` is required (no fallback for very old browsers)
+* the bundle is no longer transpiled to ES5 (it requires a modern browser)
 
 ### 6.0  _(2022-02-03)_
 

@@ -1,7 +1,7 @@
-import Form from "./ui/form.coffee";
+import Form from "./ui/form";
 
 const UI = {
-  Form
+  Form,
 };
 
 export default UI;
